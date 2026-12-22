@@ -10,7 +10,8 @@ body {
   font-family: "Trebuchet MS", Verdana, sans-serif;
   line-height: 1.6;
   color: #132a3a;
-  background: #e6f1f4;
+  /*background: #e6f1f4;*/
+  background: linear-gradient(160deg, #e6f1f4, #fdf6e3); 
 }
 
 main {
@@ -23,7 +24,10 @@ h1 {
   font-size: clamp(2.2rem, 8vw, 4rem);
   line-height: 1.1;
   margin-bottom: 1rem;
+  color: #0b6e69; letter-spacing: -0.02em; 
 }
+
+h2 { margin-bottom: 0.5rem; }
 
 a {
   display: inline-block;
@@ -42,3 +46,5 @@ section {
   padding-top: 2rem;
   border-top: 2px solid #0b6e69;
 }
+
+
