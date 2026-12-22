@@ -1,0 +1,44 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  line-height: 1.6;
+  color: #132a3a;
+  background: #e6f1f4;
+}
+
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+}
+
+h1 {
+  font-size: clamp(2.2rem, 8vw, 4rem);
+  line-height: 1.1;
+  margin-bottom: 1rem;
+}
+
+a {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.7rem 1.4rem;
+  color: #fff;
+  background: #0b6e69;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+a:hover { background: #084f4b; }
+
+section {
+  margin-top: 4rem;
+  padding-top: 2rem;
+  border-top: 2px solid #0b6e69;
+}
